@@ -1,10 +1,10 @@
-const CACHE = "mission-escape-v16";
+const CACHE = "mission-escape-v17";
 const ASSETS = [
   "./",
   "./index.html",
   "./styles.css?v=20261122-route-select",
   "./scanner.css",
-  "./app.js?v=20261204-booth-location-evidence",
+  "./app.js?v=20261204-csce17-evidence-only",
   "./scanner.js",
   "./game-data.json",
   "./manifest.webmanifest",
