@@ -1,4 +1,4 @@
-const CACHE = "mission-escape-v17";
+const CACHE = "mission-escape-v18";
 const ASSETS = [
   "./",
   "./index.html",
